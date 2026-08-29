@@ -1,0 +1,14 @@
+# Secrets & Environment
+.env
+.env.local
+
+# Databases & Persistence Files
+*.db
+*.sqlite
+
+# Python Cache & Virtual Environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
